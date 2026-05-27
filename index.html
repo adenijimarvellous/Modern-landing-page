@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MarvelHaus Realty | Future-Ready Homes</title>
+    <meta
+      name="description"
+      content="A futuristic real estate landing page for premium smart homes, investment properties, and AI-guided home search."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="MarvelHaus home">
+          <span class="brand-mark">M</span>
+          <span>MarvelHaus</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="properties.html">Properties</a>
+          <a href="intelligence.html">Intelligence</a>
+          <a href="neighborhoods.html">Neighborhoods</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <a class="nav-action" href="contact.html">Book a tour</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-grid section-wrap">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">AI-guided real estate for modern city living</p>
+            <h1 id="hero-title">Find the next address your future already knows.</h1>
+            <p class="hero-lede">
+              MarvelHaus pairs premium listings with predictive market insight, immersive tours, and a calm
+              buying experience built for people who move with intention.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="properties.html">Explore homes</a>
+              <a class="button secondary" href="intelligence.html">See insights</a>
+            </div>
+          </div>
+
+          <aside class="signal-panel reveal" aria-label="Live market snapshot">
+            <div class="panel-header">
+              <span>Live Pulse</span>
+              <strong>+18.4%</strong>
+            </div>
+            <p>Buyer interest in smart-ready luxury apartments across top growth corridors this quarter.</p>
+            <div class="pulse-bars" aria-hidden="true">
+              <span style="--height: 46%"></span>
+              <span style="--height: 72%"></span>
+              <span style="--height: 58%"></span>
+              <span style="--height: 88%"></span>
+              <span style="--height: 64%"></span>
+            </div>
+            <div class="mini-metrics">
+              <span><strong>42</strong> verified listings</span>
+              <span><strong>11 min</strong> average tour setup</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="quick-search" aria-label="Quick property search">
+        <form class="search-panel section-wrap">
+          <label>
+            Location
+            <input type="search" placeholder="Downtown, waterfront, tech district" />
+          </label>
+          <label>
+            Home type
+            <select>
+              <option>Smart apartment</option>
+              <option>Sky villa</option>
+              <option>Townhouse</option>
+              <option>Investment suite</option>
+            </select>
+          </label>
+          <label>
+            Budget
+            <select>
+              <option>$600k - $1.2m</option>
+              <option>$1.2m - $2m</option>
+              <option>$2m - $5m</option>
+              <option>$5m+</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Match me</button>
+        </form>
+      </section>
+
+      <section class="section-wrap section-block" id="properties">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured homes</p>
+          <h2>Curated spaces with intelligent infrastructure.</h2>
+          <p>
+            Browse future-ready properties selected for location strength, comfort, technology, and resale
+            potential.
+          </p>
+        </div>
+
+        <div class="filter-row reveal" role="group" aria-label="Filter featured properties">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="penthouse">Penthouses</button>
+          <button class="filter-button" type="button" data-filter="villa">Villas</button>
+          <button class="filter-button" type="button" data-filter="investment">Investment</button>
+        </div>
+
+        <div class="property-grid">
+          <article class="property-card reveal" data-category="penthouse">
+            <img
+              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+              alt="Luxury modern living room with wide city views"
+            />
+            <div class="property-content">
+              <span class="property-tag">Penthouse</span>
+              <h3>Aurora Sky Residence</h3>
+              <p>3 beds &bull; 3.5 baths &bull; private sky garden</p>
+              <div class="property-meta">
+                <strong>$2.8M</strong>
+                <span>Downtown Core</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-category="villa">
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+              alt="Contemporary glass house surrounded by warm exterior lighting"
+            />
+            <div class="property-content">
+              <span class="property-tag">Villa</span>
+              <h3>Solace Glass Villa</h3>
+              <p>5 beds &bull; wellness deck &bull; adaptive lighting</p>
+              <div class="property-meta">
+                <strong>$4.1M</strong>
+                <span>Ridge District</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-category="investment">
+            <img
+              src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80"
+              alt="Bright modern house with clean architecture and large windows"
+            />
+            <div class="property-content">
+              <span class="property-tag">Investment</span>
+              <h3>Vector Loft Portfolio</h3>
+              <p>8 units &bull; 94% occupancy &bull; transit linked</p>
+              <div class="property-meta">
+                <strong>$6.7M</strong>
+                <span>Innovation Mile</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-category="penthouse">
+            <img
+              src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=900&q=80"
+              alt="Modern apartment kitchen and dining area with polished finishes"
+            />
+            <div class="property-content">
+              <span class="property-tag">Penthouse</span>
+              <h3>Halo Terrace Duplex</h3>
+              <p>4 beds &bull; cinema lounge &bull; lagoon-facing terrace</p>
+              <div class="property-meta">
+                <strong>$3.4M</strong>
+                <span>Victoria Island</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-category="villa">
+            <img
+              src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=80"
+              alt="Bright luxury home exterior with pool and landscaped garden"
+            />
+            <div class="property-content">
+              <span class="property-tag">Villa</span>
+              <h3>Meridian Court Villa</h3>
+              <p>6 beds &bull; pool court &bull; solar storage</p>
+              <div class="property-meta">
+                <strong>$5.2M</strong>
+                <span>Banana Island</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="property-card reveal" data-category="investment">
+            <img
+              src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80"
+              alt="Clean modern residential building exterior"
+            />
+            <div class="property-content">
+              <span class="property-tag">Investment</span>
+              <h3>Pulse Micro-Suites</h3>
+              <p>18 keys &bull; short-let ready &bull; managed entry</p>
+              <div class="property-meta">
+                <strong>$8.9M</strong>
+                <span>Lekki Phase 1</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="intelligence section-block" id="intelligence">
+        <div class="section-wrap intelligence-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Market intelligence</p>
+            <h2>Sharper decisions before you schedule the tour.</h2>
+            <p>
+              Our advisory layer turns neighborhood movement, rental yield, commute patterns, and building
+              quality into clear next steps.
+            </p>
+          </div>
+
+          <div class="estimator reveal">
+            <div class="estimator-top">
+              <span>Affordability Signal</span>
+              <strong id="score-value">82</strong>
+            </div>
+            <label for="budget-range">Monthly investment comfort</label>
+            <input id="budget-range" type="range" min="2500" max="18000" step="500" value="8500" />
+            <div class="range-readout">
+              <span id="budget-value">$8,500</span>
+              <span>Estimated monthly</span>
+            </div>
+            <div class="insight-list">
+              <p><strong>Best match:</strong> waterfront apartments and mixed-use towers.</p>
+              <p><strong>Recommended move:</strong> book a private tour within 72 hours.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap section-block" id="neighborhoods">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Neighborhoods</p>
+          <h2>Choose by lifestyle, not just coordinates.</h2>
+        </div>
+
+        <div class="neighborhood-grid">
+          <article class="neighborhood reveal">
+            <span>01</span>
+            <h3>Waterfront Loop</h3>
+            <p>Quiet mornings, marina views, premium dining, and strong rental demand.</p>
+          </article>
+          <article class="neighborhood reveal">
+            <span>02</span>
+            <h3>Innovation Mile</h3>
+            <p>Walkable offices, new transit, and high-growth mixed-use developments.</p>
+          </article>
+          <article class="neighborhood reveal">
+            <span>03</span>
+            <h3>Ridge District</h3>
+            <p>Private roads, larger lots, wellness amenities, and skyline-facing homes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="testimonial-band section-block" aria-label="Client testimonial">
+        <div class="section-wrap quote-wrap reveal">
+          <blockquote>
+            &ldquo;MarvelHaus made the search feel precise. Every recommendation had a reason, and every tour was
+            worth our time.&rdquo;
+          </blockquote>
+          <p>Marvellous A., founder and homeowner</p>
+        </div>
+      </section>
+
+      <section class="section-wrap contact-section section-block" id="contact">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Private advisory</p>
+          <h2>Tell us what home should feel like next.</h2>
+          <p>
+            Share your ideal location, timing, and property goals. A MarvelHaus advisor will prepare a short,
+            tailored shortlist.
+          </p>
+        </div>
+
+        <form class="contact-form reveal">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Goal
+            <textarea placeholder="I want a smart apartment near..." rows="4"></textarea>
+          </label>
+          <button class="button primary" type="submit">Request shortlist</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-wrap footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="index.html">
+            <span class="brand-mark">M</span>
+            <span>MarvelHaus</span>
+          </a>
+          <p>Future-ready real estate advisory for ambitious movers in Lagos and beyond.</p>
+          <address>
+            18 Admiralty Way, Lekki Phase 1, Lagos, Nigeria<br />
+            +234 812 555 0198<br />
+            hello@marvelhaus.example
+          </address>
+        </div>
+        <div class="footer-links">
+          <h2>Quick links</h2>
+          <a href="properties.html">Properties</a>
+          <a href="intelligence.html">Intelligence</a>
+          <a href="neighborhoods.html">Neighborhoods</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-social">
+          <h2>Social</h2>
+          <div class="social-row" aria-label="Social media links">
+            <a href="https://www.instagram.com/" aria-label="Instagram">IG</a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a>
+            <a href="https://x.com/" aria-label="X">X</a>
+          </div>
+          <p>&copy; 2026 MarvelHaus Realty. All rights reserved.</p>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
